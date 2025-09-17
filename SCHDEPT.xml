@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schoolsoft>
+<table name="SCHDEPT" info="處室資料表">
+<column name="UUID" type="VARCHAR" size="40" info="唯一值" />
+<column name="DEPT_ID" type="VARCHAR" size="10" default="''" notNull="true" info="處室ID" />
+<column name="DEPT_NAME" type="VARCHAR" size="40" info="處室名稱(可變更)" />
+<column name="DEPT_SYS_NAME" type="VARCHAR" size="30" info="處室系統名稱" />
+<column name="DEPT_PHONE" type="VARCHAR" size="20" info="處室電話" />
+<column name="W0" type="CHARACTER" size="1" />
+<column name="W1" type="CHARACTER" size="1" />
+<column name="W2" type="CHARACTER" size="1" />
+<column name="W3" type="CHARACTER" size="1" />
+<column name="W4" type="CHARACTER" size="1" />
+<column name="W5" type="CHARACTER" size="1" />
+<column name="W6" type="CHARACTER" size="1" />
+<column name="STATUS" type="VARCHAR" size="5" info="狀態 0:停用 1:啟用 -2:第二層停用 2:第二層啟用 -3:第三層停用 3:第三層啟用" />
+<column name="SCHDAT" type="VARCHAR" size="5" info="行事曆 1:顯示 0:不顯示" />
+<column name="CON_USER" type="VARCHAR" size="70" info="資料建立人員" />
+<column name="CON_TIME" type="VARCHAR" size="20" info="資料建立時間" />
+<column name="CON_MODULE" type="VARCHAR" size="100" info="資料建立模組" />
+<column name="CON_IP" type="VARCHAR" size="39" />
+<column name="MOD_USER" type="VARCHAR" size="70" info="資料修改人員" />
+<column name="MOD_TIME" type="VARCHAR" size="20" info="資料修改時間" />
+<column name="MOD_MODULE" type="VARCHAR" size="100" info="資料修改模組" />
+<column name="MOD_IP" type="VARCHAR" size="39" />
+<column name="DEPTSTR" type="VARCHAR" size="30" />
+<column name="DEPT_NO" type="VARCHAR" size="10" />
+<column name="DEPT_FAX" type="VARCHAR" size="20" info="傳真號碼" />
+<column name="DEPT_DUTY" type="VARCHAR" size="2500" info="業務職掌" />
+<column name="DEPT_MEMO" type="VARCHAR" size="1000" info="處室備註" />
+<column name="MEMO" type="VARCHAR" size="1000" info="處室說明" />
+<column name="MENU" type="VARCHAR" size="1" info="1:顯示於menu" />
+<column name="NTPC_HUMAN_DEPT" type="VARCHAR" size="4" />
+<column name="SCHOOL_YEAR_ACCESS" type="VARCHAR" size="4" info="學制屬性" />
+<column name="ROW_UPDATE_TIME" info="記錄更新時間" type="VARCHAR" size="14" />
+<column name="DEPARTMENT_CODE" type="VARCHAR" size="3" info="中介資料處室代碼" />
+<column name="DEPARTMENT" type="VARCHAR" size="20" info="中介資料處室" />
+</table>
+<indexes>
+<index name="SCHDEPT_IDX1" unique="D" columns="+DEPT_ID+STATUS" />
+<index name="SCHDEPT_IDX2" unique="D" columns="+STATUS" />
+<index name="SCHDEPT_IDX3" unique="D" columns="+DEPT_NAME" />
+<index name="SCHDEPT_UUID" unique="D" columns="+UUID" />
+</indexes>
+</schoolsoft>
+

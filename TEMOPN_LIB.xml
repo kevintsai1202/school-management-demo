@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schoolsoft>
+<table name="TEMOPN_LIB" info="公告類別與重要程度">
+<column name="UUID" type="VARCHAR" size="40" info="UUID" />
+<column name="ID" identity="true" type="INTEGER" size="4" notNull="true" />
+<column name="TYPE" info="0:公告類別, 1:重要程度" type="VARCHAR" size="2" />
+<column name="NO" type="VARCHAR" size="2" />
+<column name="NAME" type="VARCHAR" size="50" default="''" notNull="true" />
+<column name="SETDEFAULT" info="預設選項(1:預設)" type="VARCHAR" size="1" />
+<column name="SHOWTAG" info="查詢標籤(1:是，0：否)" type="VARCHAR" size="1" />
+<column name="STATUS" info="狀態(1:啟用，0：停用)" type="VARCHAR" size="1" />
+<column name="FILE_UPLOAD_AUTH" info="是否使用新版檔案上傳格式(1:是，0：否)" type="VARCHAR" size="1" />
+<column name="CON_USER" type="VARCHAR" size="70" />
+<column name="CON_TIME" type="VARCHAR" size="20" />
+<column name="CON_MODULE" type="VARCHAR" size="130" />
+<column name="CON_IP" type="VARCHAR" size="39" />
+<column name="MOD_USER" type="VARCHAR" size="70" />
+<column name="MOD_TIME" type="VARCHAR" size="20" />
+<column name="MOD_MODULE" type="VARCHAR" size="130" />
+<column name="MOD_IP" type="VARCHAR" size="39" />
+</table>
+<indexes>
+<index name="TEMOPN_LIB_UUID" unique="D" columns="+UUID" />
+<index name="TEMOPN_LIB1" unique="P" columns="+ID" />
+<index name="TEMOPN_LIB2" unique="D" columns="+TYPE+NAME" />
+</indexes>
+</schoolsoft>
